@@ -1,0 +1,1202 @@
+[
+  {
+    "codigo": "Z001",
+    "marca": "Nike",
+    "modelo": "Revolution 7",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z002",
+    "marca": "Nike",
+    "modelo": "Revolution 7",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z003",
+    "marca": "Nike",
+    "modelo": "Revolution 7",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z004",
+    "marca": "Nike",
+    "modelo": "Revolution 7",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z005",
+    "marca": "Nike",
+    "modelo": "Revolution 7",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z006",
+    "marca": "Nike",
+    "modelo": "Revolution 7",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z007",
+    "marca": "Nike",
+    "modelo": "Pegasus 40",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 250000
+  },
+  {
+    "codigo": "Z008",
+    "marca": "Nike",
+    "modelo": "Pegasus 40",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 250000
+  },
+  {
+    "codigo": "Z009",
+    "marca": "Nike",
+    "modelo": "Pegasus 40",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 250000
+  },
+  {
+    "codigo": "Z010",
+    "marca": "Nike",
+    "modelo": "Pegasus 40",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 250000
+  },
+  {
+    "codigo": "Z011",
+    "marca": "Nike",
+    "modelo": "Pegasus 40",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 250000
+  },
+  {
+    "codigo": "Z012",
+    "marca": "Nike",
+    "modelo": "Pegasus 40",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 250000
+  },
+  {
+    "codigo": "Z013",
+    "marca": "Nike",
+    "modelo": "Dunk Low",
+    "gama": "Alta",
+    "talla": 36,
+    "precio_compra": 295000
+  },
+  {
+    "codigo": "Z014",
+    "marca": "Nike",
+    "modelo": "Dunk Low",
+    "gama": "Alta",
+    "talla": 37,
+    "precio_compra": 295000
+  },
+  {
+    "codigo": "Z015",
+    "marca": "Nike",
+    "modelo": "Dunk Low",
+    "gama": "Alta",
+    "talla": 38,
+    "precio_compra": 295000
+  },
+  {
+    "codigo": "Z016",
+    "marca": "Nike",
+    "modelo": "Dunk Low",
+    "gama": "Alta",
+    "talla": 39,
+    "precio_compra": 295000
+  },
+  {
+    "codigo": "Z017",
+    "marca": "Nike",
+    "modelo": "Dunk Low",
+    "gama": "Alta",
+    "talla": 40,
+    "precio_compra": 295000
+  },
+  {
+    "codigo": "Z018",
+    "marca": "Nike",
+    "modelo": "Dunk Low",
+    "gama": "Alta",
+    "talla": 41,
+    "precio_compra": 295000
+  },
+  {
+    "codigo": "Z019",
+    "marca": "Nike",
+    "modelo": "Air Force 1",
+    "gama": "Alta",
+    "talla": 36,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z020",
+    "marca": "Nike",
+    "modelo": "Air Force 1",
+    "gama": "Alta",
+    "talla": 37,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z021",
+    "marca": "Nike",
+    "modelo": "Air Force 1",
+    "gama": "Alta",
+    "talla": 38,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z022",
+    "marca": "Nike",
+    "modelo": "Air Force 1",
+    "gama": "Alta",
+    "talla": 39,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z023",
+    "marca": "Nike",
+    "modelo": "Air Force 1",
+    "gama": "Alta",
+    "talla": 40,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z024",
+    "marca": "Nike",
+    "modelo": "Air Force 1",
+    "gama": "Alta",
+    "talla": 41,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z025",
+    "marca": "Nike",
+    "modelo": "Air Max 90",
+    "gama": "Alta",
+    "talla": 36,
+    "precio_compra": 340000
+  },
+  {
+    "codigo": "Z026",
+    "marca": "Nike",
+    "modelo": "Air Max 90",
+    "gama": "Alta",
+    "talla": 37,
+    "precio_compra": 340000
+  },
+  {
+    "codigo": "Z027",
+    "marca": "Nike",
+    "modelo": "Air Max 90",
+    "gama": "Alta",
+    "talla": 38,
+    "precio_compra": 340000
+  },
+  {
+    "codigo": "Z028",
+    "marca": "Nike",
+    "modelo": "Air Max 90",
+    "gama": "Alta",
+    "talla": 39,
+    "precio_compra": 340000
+  },
+  {
+    "codigo": "Z029",
+    "marca": "Nike",
+    "modelo": "Air Max 90",
+    "gama": "Alta",
+    "talla": 40,
+    "precio_compra": 340000
+  },
+  {
+    "codigo": "Z030",
+    "marca": "Nike",
+    "modelo": "Air Max 90",
+    "gama": "Alta",
+    "talla": 41,
+    "precio_compra": 340000
+  },
+  {
+    "codigo": "Z031",
+    "marca": "Adidas",
+    "modelo": "Runfalcon",
+    "gama": "Baja",
+    "talla": 36,
+    "precio_compra": 140000
+  },
+  {
+    "codigo": "Z032",
+    "marca": "Adidas",
+    "modelo": "Runfalcon",
+    "gama": "Baja",
+    "talla": 37,
+    "precio_compra": 140000
+  },
+  {
+    "codigo": "Z033",
+    "marca": "Adidas",
+    "modelo": "Runfalcon",
+    "gama": "Baja",
+    "talla": 38,
+    "precio_compra": 140000
+  },
+  {
+    "codigo": "Z034",
+    "marca": "Adidas",
+    "modelo": "Runfalcon",
+    "gama": "Baja",
+    "talla": 39,
+    "precio_compra": 140000
+  },
+  {
+    "codigo": "Z035",
+    "marca": "Adidas",
+    "modelo": "Runfalcon",
+    "gama": "Baja",
+    "talla": 40,
+    "precio_compra": 140000
+  },
+  {
+    "codigo": "Z036",
+    "marca": "Adidas",
+    "modelo": "Runfalcon",
+    "gama": "Baja",
+    "talla": 41,
+    "precio_compra": 140000
+  },
+  {
+    "codigo": "Z037",
+    "marca": "Adidas",
+    "modelo": "Campus",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z038",
+    "marca": "Adidas",
+    "modelo": "Campus",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z039",
+    "marca": "Adidas",
+    "modelo": "Campus",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z040",
+    "marca": "Adidas",
+    "modelo": "Campus",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z041",
+    "marca": "Adidas",
+    "modelo": "Campus",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z042",
+    "marca": "Adidas",
+    "modelo": "Campus",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z043",
+    "marca": "Adidas",
+    "modelo": "Gazelle",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 260000
+  },
+  {
+    "codigo": "Z044",
+    "marca": "Adidas",
+    "modelo": "Gazelle",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 260000
+  },
+  {
+    "codigo": "Z045",
+    "marca": "Adidas",
+    "modelo": "Gazelle",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 260000
+  },
+  {
+    "codigo": "Z046",
+    "marca": "Adidas",
+    "modelo": "Gazelle",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 260000
+  },
+  {
+    "codigo": "Z047",
+    "marca": "Adidas",
+    "modelo": "Gazelle",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 260000
+  },
+  {
+    "codigo": "Z048",
+    "marca": "Adidas",
+    "modelo": "Gazelle",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 260000
+  },
+  {
+    "codigo": "Z049",
+    "marca": "Adidas",
+    "modelo": "Forum Low",
+    "gama": "Alta",
+    "talla": 36,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z050",
+    "marca": "Adidas",
+    "modelo": "Forum Low",
+    "gama": "Alta",
+    "talla": 37,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z051",
+    "marca": "Adidas",
+    "modelo": "Forum Low",
+    "gama": "Alta",
+    "talla": 38,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z052",
+    "marca": "Adidas",
+    "modelo": "Forum Low",
+    "gama": "Alta",
+    "talla": 39,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z053",
+    "marca": "Adidas",
+    "modelo": "Forum Low",
+    "gama": "Alta",
+    "talla": 40,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z054",
+    "marca": "Adidas",
+    "modelo": "Forum Low",
+    "gama": "Alta",
+    "talla": 41,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z055",
+    "marca": "Adidas",
+    "modelo": "Superstar",
+    "gama": "Alta",
+    "talla": 36,
+    "precio_compra": 310000
+  },
+  {
+    "codigo": "Z056",
+    "marca": "Adidas",
+    "modelo": "Superstar",
+    "gama": "Alta",
+    "talla": 37,
+    "precio_compra": 310000
+  },
+  {
+    "codigo": "Z057",
+    "marca": "Adidas",
+    "modelo": "Superstar",
+    "gama": "Alta",
+    "talla": 38,
+    "precio_compra": 310000
+  },
+  {
+    "codigo": "Z058",
+    "marca": "Adidas",
+    "modelo": "Superstar",
+    "gama": "Alta",
+    "talla": 39,
+    "precio_compra": 310000
+  },
+  {
+    "codigo": "Z059",
+    "marca": "Adidas",
+    "modelo": "Superstar",
+    "gama": "Alta",
+    "talla": 40,
+    "precio_compra": 310000
+  },
+  {
+    "codigo": "Z060",
+    "marca": "Adidas",
+    "modelo": "Superstar",
+    "gama": "Alta",
+    "talla": 41,
+    "precio_compra": 310000
+  },
+  {
+    "codigo": "Z061",
+    "marca": "Puma",
+    "modelo": "Smash",
+    "gama": "Baja",
+    "talla": 36,
+    "precio_compra": 120000
+  },
+  {
+    "codigo": "Z062",
+    "marca": "Puma",
+    "modelo": "Smash",
+    "gama": "Baja",
+    "talla": 37,
+    "precio_compra": 120000
+  },
+  {
+    "codigo": "Z063",
+    "marca": "Puma",
+    "modelo": "Smash",
+    "gama": "Baja",
+    "talla": 38,
+    "precio_compra": 120000
+  },
+  {
+    "codigo": "Z064",
+    "marca": "Puma",
+    "modelo": "Smash",
+    "gama": "Baja",
+    "talla": 39,
+    "precio_compra": 120000
+  },
+  {
+    "codigo": "Z065",
+    "marca": "Puma",
+    "modelo": "Smash",
+    "gama": "Baja",
+    "talla": 40,
+    "precio_compra": 120000
+  },
+  {
+    "codigo": "Z066",
+    "marca": "Puma",
+    "modelo": "Smash",
+    "gama": "Baja",
+    "talla": 41,
+    "precio_compra": 120000
+  },
+  {
+    "codigo": "Z067",
+    "marca": "Puma",
+    "modelo": "Caven",
+    "gama": "Baja",
+    "talla": 36,
+    "precio_compra": 145000
+  },
+  {
+    "codigo": "Z068",
+    "marca": "Puma",
+    "modelo": "Caven",
+    "gama": "Baja",
+    "talla": 37,
+    "precio_compra": 145000
+  },
+  {
+    "codigo": "Z069",
+    "marca": "Puma",
+    "modelo": "Caven",
+    "gama": "Baja",
+    "talla": 38,
+    "precio_compra": 145000
+  },
+  {
+    "codigo": "Z070",
+    "marca": "Puma",
+    "modelo": "Caven",
+    "gama": "Baja",
+    "talla": 39,
+    "precio_compra": 145000
+  },
+  {
+    "codigo": "Z071",
+    "marca": "Puma",
+    "modelo": "Caven",
+    "gama": "Baja",
+    "talla": 40,
+    "precio_compra": 145000
+  },
+  {
+    "codigo": "Z072",
+    "marca": "Puma",
+    "modelo": "Caven",
+    "gama": "Baja",
+    "talla": 41,
+    "precio_compra": 145000
+  },
+  {
+    "codigo": "Z073",
+    "marca": "Puma",
+    "modelo": "Carina",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z074",
+    "marca": "Puma",
+    "modelo": "Carina",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z075",
+    "marca": "Puma",
+    "modelo": "Carina",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z076",
+    "marca": "Puma",
+    "modelo": "Carina",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z077",
+    "marca": "Puma",
+    "modelo": "Carina",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z078",
+    "marca": "Puma",
+    "modelo": "Carina",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z079",
+    "marca": "Puma",
+    "modelo": "Rider",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 240000
+  },
+  {
+    "codigo": "Z080",
+    "marca": "Puma",
+    "modelo": "Rider",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 240000
+  },
+  {
+    "codigo": "Z081",
+    "marca": "Puma",
+    "modelo": "Rider",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 240000
+  },
+  {
+    "codigo": "Z082",
+    "marca": "Puma",
+    "modelo": "Rider",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 240000
+  },
+  {
+    "codigo": "Z083",
+    "marca": "Puma",
+    "modelo": "Rider",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 240000
+  },
+  {
+    "codigo": "Z084",
+    "marca": "Puma",
+    "modelo": "Rider",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 240000
+  },
+  {
+    "codigo": "Z085",
+    "marca": "Puma",
+    "modelo": "RS-X",
+    "gama": "Alta",
+    "talla": 36,
+    "precio_compra": 290000
+  },
+  {
+    "codigo": "Z086",
+    "marca": "Puma",
+    "modelo": "RS-X",
+    "gama": "Alta",
+    "talla": 37,
+    "precio_compra": 290000
+  },
+  {
+    "codigo": "Z087",
+    "marca": "Puma",
+    "modelo": "RS-X",
+    "gama": "Alta",
+    "talla": 38,
+    "precio_compra": 290000
+  },
+  {
+    "codigo": "Z088",
+    "marca": "Puma",
+    "modelo": "RS-X",
+    "gama": "Alta",
+    "talla": 39,
+    "precio_compra": 290000
+  },
+  {
+    "codigo": "Z089",
+    "marca": "Puma",
+    "modelo": "RS-X",
+    "gama": "Alta",
+    "talla": 40,
+    "precio_compra": 290000
+  },
+  {
+    "codigo": "Z090",
+    "marca": "Puma",
+    "modelo": "RS-X",
+    "gama": "Alta",
+    "talla": 41,
+    "precio_compra": 290000
+  },
+  {
+    "codigo": "Z091",
+    "marca": "Vans",
+    "modelo": "Authentic",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z092",
+    "marca": "Vans",
+    "modelo": "Authentic",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z093",
+    "marca": "Vans",
+    "modelo": "Authentic",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z094",
+    "marca": "Vans",
+    "modelo": "Authentic",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z095",
+    "marca": "Vans",
+    "modelo": "Authentic",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z096",
+    "marca": "Vans",
+    "modelo": "Authentic",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 190000
+  },
+  {
+    "codigo": "Z097",
+    "marca": "Vans",
+    "modelo": "Era",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 200000
+  },
+  {
+    "codigo": "Z098",
+    "marca": "Vans",
+    "modelo": "Era",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 200000
+  },
+  {
+    "codigo": "Z099",
+    "marca": "Vans",
+    "modelo": "Era",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 200000
+  },
+  {
+    "codigo": "Z100",
+    "marca": "Vans",
+    "modelo": "Era",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 200000
+  },
+  {
+    "codigo": "Z101",
+    "marca": "Vans",
+    "modelo": "Era",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 200000
+  },
+  {
+    "codigo": "Z102",
+    "marca": "Vans",
+    "modelo": "Era",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 200000
+  },
+  {
+    "codigo": "Z103",
+    "marca": "Vans",
+    "modelo": "Old Skool",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z104",
+    "marca": "Vans",
+    "modelo": "Old Skool",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z105",
+    "marca": "Vans",
+    "modelo": "Old Skool",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z106",
+    "marca": "Vans",
+    "modelo": "Old Skool",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z107",
+    "marca": "Vans",
+    "modelo": "Old Skool",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z108",
+    "marca": "Vans",
+    "modelo": "Old Skool",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 230000
+  },
+  {
+    "codigo": "Z109",
+    "marca": "Vans",
+    "modelo": "Sk8-Hi",
+    "gama": "Alta",
+    "talla": 36,
+    "precio_compra": 280000
+  },
+  {
+    "codigo": "Z110",
+    "marca": "Vans",
+    "modelo": "Sk8-Hi",
+    "gama": "Alta",
+    "talla": 37,
+    "precio_compra": 280000
+  },
+  {
+    "codigo": "Z111",
+    "marca": "Vans",
+    "modelo": "Sk8-Hi",
+    "gama": "Alta",
+    "talla": 38,
+    "precio_compra": 280000
+  },
+  {
+    "codigo": "Z112",
+    "marca": "Vans",
+    "modelo": "Sk8-Hi",
+    "gama": "Alta",
+    "talla": 39,
+    "precio_compra": 280000
+  },
+  {
+    "codigo": "Z113",
+    "marca": "Vans",
+    "modelo": "Sk8-Hi",
+    "gama": "Alta",
+    "talla": 40,
+    "precio_compra": 280000
+  },
+  {
+    "codigo": "Z114",
+    "marca": "Vans",
+    "modelo": "Sk8-Hi",
+    "gama": "Alta",
+    "talla": 41,
+    "precio_compra": 280000
+  },
+  {
+    "codigo": "Z115",
+    "marca": "Vans",
+    "modelo": "Knu Skool",
+    "gama": "Alta",
+    "talla": 36,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z116",
+    "marca": "Vans",
+    "modelo": "Knu Skool",
+    "gama": "Alta",
+    "talla": 37,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z117",
+    "marca": "Vans",
+    "modelo": "Knu Skool",
+    "gama": "Alta",
+    "talla": 38,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z118",
+    "marca": "Vans",
+    "modelo": "Knu Skool",
+    "gama": "Alta",
+    "talla": 39,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z119",
+    "marca": "Vans",
+    "modelo": "Knu Skool",
+    "gama": "Alta",
+    "talla": 40,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z120",
+    "marca": "Vans",
+    "modelo": "Knu Skool",
+    "gama": "Alta",
+    "talla": 41,
+    "precio_compra": 300000
+  },
+  {
+    "codigo": "Z121",
+    "marca": "Converse",
+    "modelo": "CTAS",
+    "gama": "Baja",
+    "talla": 36,
+    "precio_compra": 130000
+  },
+  {
+    "codigo": "Z122",
+    "marca": "Converse",
+    "modelo": "CTAS",
+    "gama": "Baja",
+    "talla": 37,
+    "precio_compra": 130000
+  },
+  {
+    "codigo": "Z123",
+    "marca": "Converse",
+    "modelo": "CTAS",
+    "gama": "Baja",
+    "talla": 38,
+    "precio_compra": 130000
+  },
+  {
+    "codigo": "Z124",
+    "marca": "Converse",
+    "modelo": "CTAS",
+    "gama": "Baja",
+    "talla": 39,
+    "precio_compra": 130000
+  },
+  {
+    "codigo": "Z125",
+    "marca": "Converse",
+    "modelo": "CTAS",
+    "gama": "Baja",
+    "talla": 40,
+    "precio_compra": 130000
+  },
+  {
+    "codigo": "Z126",
+    "marca": "Converse",
+    "modelo": "CTAS",
+    "gama": "Baja",
+    "talla": 41,
+    "precio_compra": 130000
+  },
+  {
+    "codigo": "Z127",
+    "marca": "Converse",
+    "modelo": "Chuck Taylor",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z128",
+    "marca": "Converse",
+    "modelo": "Chuck Taylor",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z129",
+    "marca": "Converse",
+    "modelo": "Chuck Taylor",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z130",
+    "marca": "Converse",
+    "modelo": "Chuck Taylor",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z131",
+    "marca": "Converse",
+    "modelo": "Chuck Taylor",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z132",
+    "marca": "Converse",
+    "modelo": "Chuck Taylor",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 180000
+  },
+  {
+    "codigo": "Z133",
+    "marca": "Converse",
+    "modelo": "Weapon",
+    "gama": "Media",
+    "talla": 36,
+    "precio_compra": 220000
+  },
+  {
+    "codigo": "Z134",
+    "marca": "Converse",
+    "modelo": "Weapon",
+    "gama": "Media",
+    "talla": 37,
+    "precio_compra": 220000
+  },
+  {
+    "codigo": "Z135",
+    "marca": "Converse",
+    "modelo": "Weapon",
+    "gama": "Media",
+    "talla": 38,
+    "precio_compra": 220000
+  },
+  {
+    "codigo": "Z136",
+    "marca": "Converse",
+    "modelo": "Weapon",
+    "gama": "Media",
+    "talla": 39,
+    "precio_compra": 220000
+  },
+  {
+    "codigo": "Z137",
+    "marca": "Converse",
+    "modelo": "Weapon",
+    "gama": "Media",
+    "talla": 40,
+    "precio_compra": 220000
+  },
+  {
+    "codigo": "Z138",
+    "marca": "Converse",
+    "modelo": "Weapon",
+    "gama": "Media",
+    "talla": 41,
+    "precio_compra": 220000
+  },
+  {
+    "codigo": "Z139",
+    "marca": "Converse",
+    "modelo": "All Star Lift",
+    "gama": "Alta",
+    "talla": 36,
+    "precio_compra": 270000
+  },
+  {
+    "codigo": "Z140",
+    "marca": "Converse",
+    "modelo": "All Star Lift",
+    "gama": "Alta",
+    "talla": 37,
+    "precio_compra": 270000
+  },
+  {
+    "codigo": "Z141",
+    "marca": "Converse",
+    "modelo": "All Star Lift",
+    "gama": "Alta",
+    "talla": 38,
+    "precio_compra": 270000
+  },
+  {
+    "codigo": "Z142",
+    "marca": "Converse",
+    "modelo": "All Star Lift",
+    "gama": "Alta",
+    "talla": 39,
+    "precio_compra": 270000
+  },
+  {
+    "codigo": "Z143",
+    "marca": "Converse",
+    "modelo": "All Star Lift",
+    "gama": "Alta",
+    "talla": 40,
+    "precio_compra": 270000
+  },
+  {
+    "codigo": "Z144",
+    "marca": "Converse",
+    "modelo": "All Star Lift",
+    "gama": "Alta",
+    "talla": 41,
+    "precio_compra": 270000
+  },
+  {
+    "codigo": "Z145",
+    "marca": "Converse",
+    "modelo": "Run Star",
+    "gama": "Alta",
+    "talla": 36,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z146",
+    "marca": "Converse",
+    "modelo": "Run Star",
+    "gama": "Alta",
+    "talla": 37,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z147",
+    "marca": "Converse",
+    "modelo": "Run Star",
+    "gama": "Alta",
+    "talla": 38,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z148",
+    "marca": "Converse",
+    "modelo": "Run Star",
+    "gama": "Alta",
+    "talla": 39,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z149",
+    "marca": "Converse",
+    "modelo": "Run Star",
+    "gama": "Alta",
+    "talla": 40,
+    "precio_compra": 320000
+  },
+  {
+    "codigo": "Z150",
+    "marca": "Converse",
+    "modelo": "Run Star",
+    "gama": "Alta",
+    "talla": 41,
+    "precio_compra": 320000
+  }
+]
